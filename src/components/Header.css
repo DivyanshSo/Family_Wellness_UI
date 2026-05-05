@@ -1,0 +1,27 @@
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  color: #a21d4c;
+}
+
+.tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #888;
+}
+
+nav a {
+  padding: 10px 20px;
+  color: white;
+}
+
+.active {
+  background: #a21d4c;
+}
